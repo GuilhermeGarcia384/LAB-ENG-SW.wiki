@@ -28,7 +28,7 @@ Este projeto foi desenvolvido com o objetivo de aplicar conceitos de engenharia 
 
 | Página | Descrição |
 |--------|-----------|
-| [📌 Casos de Uso & Estórias](./Cenários-de-Negocio) | Cenários de negócio do sistema |
+| [📌 Casos de Uso & Estórias](./Cenários-de-Negócio) | Cenários de negócio do sistema |
 | [🧠 Visão Lógica](./Visao-Logica) | Diagrama de classes e estados |
 | [⚙️ Visão de Processos](./Visao-de-Processos) | Sequência, atividades e comunicação |
 | [🔧 Visão de Desenvolvimento](./Visao-de-Desenvolvimento) | Componentes e pacotes |
